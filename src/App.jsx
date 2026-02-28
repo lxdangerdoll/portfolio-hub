@@ -124,7 +124,7 @@ const App = () => {
              <div className="w-56 h-56 rounded-full border-4 border-pink-500 shadow-[0_0_30px_#ec489933] overflow-hidden bg-slate-900 relative">
                 <div className="absolute inset-0 bg-gradient-to-tr from-purple-900/40 to-transparent mix-blend-overlay" />
                 <img 
-                  src="./public/mercy-profile.png" 
+                  src="mercy-profile.png" 
                   alt="Alexa King" 
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                   onError={(e) => { e.target.style.display = 'none'; }}
@@ -242,7 +242,7 @@ const App = () => {
 
 const MariposaVisual = () => (
   <img 
-    src="./public/Mariposa-Output.png" 
+    src="Mariposa-Output.png" 
     alt="Mariposa Output" 
     className="w-full h-full object-cover object-top" 
   />
@@ -250,7 +250,7 @@ const MariposaVisual = () => (
 
 const DadTranslatorVisual = () => (
   <img 
-    src="./public/Matilda-input.png" 
+    src="Matilda-input.png" 
     alt="Dad Translator Output" 
     className="w-full h-full object-cover object-top" 
   />
@@ -258,7 +258,7 @@ const DadTranslatorVisual = () => (
 
 const CarpenterVisual = () => (
   <img 
-    src="./public/carpenter-ui-input.png" 
+    src="carpenter-ui-input.png" 
     alt="Carpenter Audit Output" 
     className="w-full h-full object-cover object-top" 
   />
